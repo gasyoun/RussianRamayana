@@ -55,7 +55,7 @@ for r in recs:
     sa=re.search(r'\.?\s*См\. также (.+)$',full)
     if sa:
         seealso=sa.group(1).strip(); full=full[:sa.start()]
-    m=re.search(r'((?:\s*\d+(?:\s*[–—]\s*\d+)?\s*,?)+)\s*$',full)
+    m=re.search(r'(\s*\d+(?:\s*[–—]\s*\d+)?(?:(?:\s*,\s*|\s+)\d+(?:\s*[–—]\s*\d+)?)*\s*,?)\s*$',full)
     pages=[]; head_part=full
     if m and not re.search(r'см\.',full[m.start()-6:m.start()] if m.start()>6 else ''):
         head_part=full[:m.start()]

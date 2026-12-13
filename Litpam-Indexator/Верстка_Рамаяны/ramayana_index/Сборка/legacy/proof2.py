@@ -7,7 +7,7 @@ rows=[r for r in ws.iter_rows(min_row=2,values_only=True)]
 keep=[223,224,225,528,529]
 pl=pdfplumber.open(src)
 W={p:pl.pages[p-1].extract_words(keep_blank_chars=False) for p in keep}
-def nz(s): return re.sub(r'[^а-яёa-zа-я]','',s.lower().replace('\xad',''))
+def nz(s): return re.sub(r'[^а-яёa-z]','',s.lower().replace('\xad',''))
 def stem(s):
     s=nz(s); return s[:max(3,len(s)-2)] if len(s)>4 else s
 d=pymupdf.open(src); out=pymupdf.open()
