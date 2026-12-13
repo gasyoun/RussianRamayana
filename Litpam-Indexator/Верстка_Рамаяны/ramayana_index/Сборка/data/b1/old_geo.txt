@@ -1,0 +1,156 @@
+[Общее название указателя] Указатель географических названий
+[#IndexStyles%3a#Level1] Айодхья  10, 15, 25, 29–34, 36, 46–47, 53, 62, 71–72, 74, 76, 90, 95, 128, 130, 191, 209–210, 215–216, 222, 224, 228, 235–237, **243**, **244**, **256**, **257**, **259**, **261**, **265**–**267**, **271**, **272**, **274**–**276**, **278**–**280**, **282**, **291**, **292**, **300**, **304**, **314**, **334**, **346**, **351**–**353**, **355**, **357**, **359**, **361**, **364**, **365**, **367**
+[#IndexStyles%3a#Level2-Index] Необоримый [город]  34, 83, **300**
+[#IndexStyles%3a#Level1] Амаравати  30, 32, **351**
+[#IndexStyles%3a#Level1] Анга  88, **302**, **317**, **352**
+[#IndexStyles%3a#Level1] анги  **302**
+[#IndexStyles%3a#Level1] Апаратала  **352**
+[#IndexStyles%3a#Level1] Бахлика  33, **353**
+[#IndexStyles%3a#Level1] Бенгал (Бенгалия)  **250**, **354**
+[#IndexStyles%3a#Level1] Биас (древн. Випаша)  **355**
+[#IndexStyles%3a#Level1] Бинду  142, **353**
+[#IndexStyles%3a#Level1] Бхаратаварша  **357**
+[#IndexStyles%3a#Level1] Бхогавати  **353**
+[#IndexStyles%3a#Level1] Бходжи  **346**
+[#IndexStyles%3a#Level1] Бхригупрасавана  128
+[#IndexStyles%3a#Level1] Бхригупрасравана  **354**
+[#IndexStyles%3a#Level1] Бхригутунга  192, **354**
+[#IndexStyles%3a#Level1] Ванаю  33, **354**
+[#IndexStyles%3a#Level1] Ванга  **354**
+[#IndexStyles%3a#Level1] Васваукасара  **354**
+[#IndexStyles%3a#Level1] Васумати  **355**
+[#IndexStyles%3a#Level1] Ведашрути  **355**
+[#IndexStyles%3a#Level1] Видарбха  **355**
+[#IndexStyles%3a#Level1] Видеха  211, 213, **355**, **364**
+[#IndexStyles%3a#Level1] Виндхья  33, 131, **329**, **355**, **366**
+[#IndexStyles%3a#Level1] Випаша  **355**
+[#IndexStyles%3a#Level1] Вишала  148–149, 155–156, 164, **255**, **261**, **332**, **334**
+[#IndexStyles%3a#Level1] Вишала  191
+[#IndexStyles%3a#Level1] Вишнупада  **356**
+[#IndexStyles%3a#Level1] Ганга, Ганг  9–10, 17, 22, 87–88, 90–91, 111, 120–122, 126, 138–148, **258**, **274**, **275**, **316**, **317**, **326**, **328**, **331**, **332**, **353**, **355**, **356**, **358**–**365**, **367**, **369**–**371**
+[#IndexStyles%3a#Level1] Гандхара  **328**, **337**
+[#IndexStyles%3a#Level1] Гималаи  217
+[#IndexStyles%3a#Level1] Гиривраджа  112, **355**, **356**
+[#IndexStyles%3a#Level1] Гокарна  140, **357**
+[#IndexStyles%3a#Level1] Гомати  **357**
+[#IndexStyles%3a#Level1] Дакшинапатха (Южная область; совр. Декан)  **355**, **357**, **361**, **365**, **366**
+[#IndexStyles%3a#Level1] Дандака  11, 23, **357**, **358**
+[#IndexStyles%3a#Level1] Дардура  **357**
+[#IndexStyles%3a#Level1] Джамбудвипа  132, **357**
+[#IndexStyles%3a#Level1] Джамна, или Ямуна  **359**, **361**, **365**, **372**
+[#IndexStyles%3a#Level1] Джанастхана  11, **358**
+[#IndexStyles%3a#Level1] Дравида  **358**
+[#IndexStyles%3a#Level1] Дхармавардхана  **358**
+[#IndexStyles%3a#Level1] Дхармаранья  112, **352**, **358**
+[#IndexStyles%3a#Level1] Икшумати  214, **359**
+[#IndexStyles%3a#Level1] Индия  **240**, **241**, **243**, **244**, **248**, **258**, **260**–**263**, **273**, **275**, **280**, **281**, **294**, **298**, **302**, **304**, **311**, **314**, **325**, **333**, **337**, **338**, **341**, **346**, **351**, **354**–**360**, **362**, **363**, **367**–**369**, **372**, **375**
+[#IndexStyles%3a#Level1] Ионийцы (греки)  **261**, **337**
+[#IndexStyles%3a#Level1] Кайласа  90, 125, 229, **247**, **326**, **359**, **362**
+[#IndexStyles%3a#Level1] Калинганагара  **359**
+[#IndexStyles%3a#Level1] Камбоджа  33, **241**
+[#IndexStyles%3a#Level1] камбоджи  175, **337**, **338**
+[#IndexStyles%3a#Level1] Кампилья  116, **353**, **360**
+[#IndexStyles%3a#Level1] Капивати  **360**
+[#IndexStyles%3a#Level1] Карманаса  **360**
+[#IndexStyles%3a#Level1] Каруша  91–92, **318**, **351**, **360**
+[#IndexStyles%3a#Level1] Кауравы  **245**, **361**
+[#IndexStyles%3a#Level1] Каушамби  112, **360**, **361**
+[#IndexStyles%3a#Level1] Каушики  197
+[#IndexStyles%3a#Level1] Каши  52
+[#IndexStyles%3a#Level1] Кашмир  **356**
+[#IndexStyles%3a#Level1] кекаи  **282**, **359**, **372**
+[#IndexStyles%3a#Level1] Кекая  237, **360**
+[#IndexStyles%3a#Level1] кираты  175, **338**
+[#IndexStyles%3a#Level1] Кишкиндха  13, **361**
+[#IndexStyles%3a#Level1] Косала, или Кошала  52, **280**, **351**, **355**, **360**, **361**, **367**
+[#IndexStyles%3a#Level1] Кулинга  **361**
+[#IndexStyles%3a#Level1] Куру  **361**, **369**, **370**
+[#IndexStyles%3a#Level1] Куруджангала  **361**
+[#IndexStyles%3a#Level1] Кушаплава  153, **361**
+[#IndexStyles%3a#Level1] Ланка (совр. Шри-Ланка, Цейлон)  14–15, 24, **243**, **244**, **246**–**248**, **256**, **263**, **266**, **296**, **308**, **359**, **362**, **364**, **365**, **367**, **369**
+[#IndexStyles%3a#Level1] Магадха  113
+[#IndexStyles%3a#Level1] Магадхи  113
+[#IndexStyles%3a#Level1] Магадхи, или Сумагадхи  52, **356**, **362**, **366**, **368**
+[#IndexStyles%3a#Level1] Мадрас  **357**, **363**
+[#IndexStyles%3a#Level1] Мадхьядеша  **329**
+[#IndexStyles%3a#Level1] Майнака  24, **362**
+[#IndexStyles%3a#Level1] Малада  91–92, **318**, **362**
+[#IndexStyles%3a#Level1] Малая  **362**
+[#IndexStyles%3a#Level1] Манаса  90, **251**, **317**, **362**
+[#IndexStyles%3a#Level1] Мандакини  **266**, **280**, **362**
+[#IndexStyles%3a#Level1] Мандара  149, **333**, **362**
+[#IndexStyles%3a#Level1] Матсья  **301**, **319**, **343**, **363**, **374**
+[#IndexStyles%3a#Level1] Махендра  230, 232, 234–235
+[#IndexStyles%3a#Level1] Маходая  112
+[#IndexStyles%3a#Level2-Index] Каньякубджа  **356**, **363**
+[#IndexStyles%3a#Level1] Меру  **308**, **310**, **351**, **357**, **364**
+[#IndexStyles%3a#Level2-Index] Кедарнатх  **364**
+[#IndexStyles%3a#Level1] Митхила  110, 157–158, 162, 164, 205–207, 210–212, 215, 220, 222–224, 228, **255**, **261**, **334**, **344**–**346**, **353**, **355**, **357**–**360**, **363**–**365**, **367**–**370**
+[#IndexStyles%3a#Level2-Index] столица Джанаки  157
+[#IndexStyles%3a#Level1] млеччхи, или варвары  175, **338**
+[#IndexStyles%3a#Level1] мунда  **250**
+[#IndexStyles%3a#Level1] Налини  142, **364**
+[#IndexStyles%3a#Level1] Нандана  62, 99, **308**, **320**, **339**, **352**, **364**
+[#IndexStyles%3a#Level1] Нандиграма  10, 15, 23, **291**, **364**
+[#IndexStyles%3a#Level1] Нармада  **357**
+[#IndexStyles%3a#Level1] нишады  **263**, **290**
+[#IndexStyles%3a#Level1] обитель  18–19, 43–44, 77, 87–88, 98, 104–107, 109, 111, 118, 146, 158, 161, 168, 177, 181, 183, 187, 191, 235, **246**, **255**, **291**, **317**, **322**, **332**, **354**, **361**, **369**
+[#IndexStyles%3a#Level2-Index] обитель Бхарадваджи  15
+[#IndexStyles%3a#Level2-Index] обитель Бхригу  128
+[#IndexStyles%3a#Level2-Index] обитель Вальмики  **297**
+[#IndexStyles%3a#Level2-Index] обитель Васиштхи  167, 177
+[#IndexStyles%3a#Level2-Index] обитель Гаутамы  161
+[#IndexStyles%3a#Level2-Index] обитель Камы  88–89
+[#IndexStyles%3a#Level2-Index] обитель Рамы  12, **278**
+[#IndexStyles%3a#Level2-Index] обитель Ришьяшринги  42–43
+[#IndexStyles%3a#Level2-Index] обитель Шабари  12
+[#IndexStyles%3a#Level2-Index] обитель Шивы  **317**
+[#IndexStyles%3a#Level2-Index] обитель Ямы  **253**
+[#IndexStyles%3a#Level1] Павани  142, **364**
+[#IndexStyles%3a#Level1] Пампа  12, 23, **365**, **366**
+[#IndexStyles%3a#Level1] Пандавы  **245**, **361**
+[#IndexStyles%3a#Level1] Панчала  **365**
+[#IndexStyles%3a#Level1] Паталипутра  **261**
+[#IndexStyles%3a#Level1] пахлавы  **337**
+[#IndexStyles%3a#Level1] Пенджаб  **355**, **360**, **371**
+[#IndexStyles%3a#Level1] Праламба  **365**
+[#IndexStyles%3a#Level1] Прасравана  **296**
+[#IndexStyles%3a#Level1] Праяга  **365**
+[#IndexStyles%3a#Level2-Index] Аллахабад  **360**, **365**, **370**
+[#IndexStyles%3a#Level1] Пушкары, или Пушкара  191, 193, 196, **365**
+[#IndexStyles%3a#Level1] Раджагриха  **278**, **366**
+[#IndexStyles%3a#Level1] Раджастхан  **346**, **365**
+[#IndexStyles%3a#Level1] Рикшавата  70
+[#IndexStyles%3a#Level1] Ришьямука  23, **366**
+[#IndexStyles%3a#Level1] Санкашья  214, 220, **345**, **361**, **367**, **368**
+[#IndexStyles%3a#Level1] Сарасвати  **367**
+[#IndexStyles%3a#Level1] Сараю  29, 38, 48–49, 54, 85–87, 90, 130, **318**, **351**, **362**, **367**
+[#IndexStyles%3a#Level1] Саувира  52, **304**, **367**
+[#IndexStyles%3a#Level1] Саураштра  52, **304**, **367**
+[#IndexStyles%3a#Level1] Северная гора  197, 227
+[#IndexStyles%3a#Level1] Сиддхашрама  104–106, 109, 111, 118, 164, **322**
+[#IndexStyles%3a#Level1] Синдху  33, 52, 142, **299**, **304**, **367**
+[#IndexStyles%3a#Level1] Сита  142
+[#IndexStyles%3a#Level1] Судама  **368**
+[#IndexStyles%3a#Level1] Сучакшу  142, **368**
+[#IndexStyles%3a#Level1] Сьяндика  **369**
+[#IndexStyles%3a#Level1] Тамаса  17, **321**, **369**
+[#IndexStyles%3a#Level1] Тапована  177, **338**
+[#IndexStyles%3a#Level1] Трипура, или тройной город  231, **348**, **369**
+[#IndexStyles%3a#Level1] Уттара-куру  **369**
+[#IndexStyles%3a#Level1] хайхаи  216, **346**
+[#IndexStyles%3a#Level1] хариты  175, **338**
+[#IndexStyles%3a#Level1] Хастинапура  **370**
+[#IndexStyles%3a#Level1] Хладини  142, **370**
+[#IndexStyles%3a#Level1] Чайтраратха  98, **319**, **370**
+[#IndexStyles%3a#Level1] Читракута  10, 22, **266**, **278**, **280**, **362**, **370**
+[#IndexStyles%3a#Level1] шаки  175, **337**
+[#IndexStyles%3a#Level1] Шалмали  **370**
+[#IndexStyles%3a#Level1] Шараданда  **371**
+[#IndexStyles%3a#Level1] Шатадру  **371**
+[#IndexStyles%3a#Level1] Шилаваха  **371**
+[#IndexStyles%3a#Level1] Шона  111, 119–120, **360**, **362**, **371**
+[#IndexStyles%3a#Level1] Шрингавера  9, **371**
+[#IndexStyles%3a#Level1] Экасала  **372**
+[#IndexStyles%3a#Level1] яваны  175, **337**
+[#IndexStyles%3a#Level1] ядавы  **329**, **346**, **372**

@@ -1,0 +1,31 @@
+[Общее название указателя] Указатель флоры и фауны
+[#IndexStyles%3a#Level1] акула, акулы  **267**
+[#IndexStyles%3a#Level1] амалака  22, **296**
+[#IndexStyles%3a#Level1] амра  30, **298**
+[#IndexStyles%3a#Level1] ашвакарна  90, **318**
+[#IndexStyles%3a#Level1] ашока  **291**, **337**, **352**
+[#IndexStyles%3a#Level1] бадари  90, **318**
+[#IndexStyles%3a#Level1] баран  160–161
+[#IndexStyles%3a#Level1] билва  56, 90, **305**
+[#IndexStyles%3a#Level1] ветаса  58, **306**
+[#IndexStyles%3a#Level1] дарбха  21, 107, **295**
+[#IndexStyles%3a#Level1] дельфин, дельфины  143
+[#IndexStyles%3a#Level1] деодар  56, **305**
+[#IndexStyles%3a#Level1] джамбу  **357**
+[#IndexStyles%3a#Level1] дхава  90, **318**
+[#IndexStyles%3a#Level1] какубха  90, **318**
+[#IndexStyles%3a#Level1] краунча  17–19, **270**, **271**, **294**
+[#IndexStyles%3a#Level1] крокодил, крокодилы  **268**
+[#IndexStyles%3a#Level1] куша  153, 159, 225, **294**, **295**
+[#IndexStyles%3a#Level1] кхадира  56, **305**
+[#IndexStyles%3a#Level1] лань, лани  27, 167
+[#IndexStyles%3a#Level1] макара  **322**
+[#IndexStyles%3a#Level1] парни  56, **305**
+[#IndexStyles%3a#Level1] патала  90, **318**
+[#IndexStyles%3a#Level1] плакша  58, **306**
+[#IndexStyles%3a#Level1] тала  13, **291**
+[#IndexStyles%3a#Level1] тиндука  90, **318**
+[#IndexStyles%3a#Level1] удумбара  27, **298**
+[#IndexStyles%3a#Level1] черепаха, черепахи  150, **333**, **360**
+[#IndexStyles%3a#Level1] шала, или сала  30, **298**
+[#IndexStyles%3a#Level1] шлешмата  56, **305**

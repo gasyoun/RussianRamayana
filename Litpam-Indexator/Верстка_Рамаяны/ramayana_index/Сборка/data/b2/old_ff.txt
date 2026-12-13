@@ -1,0 +1,63 @@
+[Общее название указателя] Указатель  флоры и фауны
+[#IndexStyles%3a#Level1] **а**лоэ  71, 84, 86, 295, 316, 361, 437, 438, **468**
+[#IndexStyles%3a#Level1] амалака  356, 358, 369
+[#IndexStyles%3a#Level1] амра  369
+[#IndexStyles%3a#Level1] анкола  369, **520**
+[#IndexStyles%3a#Level1] аришта  369, **520**
+[#IndexStyles%3a#Level1] асана  369, **520**
+[#IndexStyles%3a#Level1] ашвакарна  383
+[#IndexStyles%3a#Level1] ашваттха  357, **518**
+[#IndexStyles%3a#Level1] ашока  47, **501**, **542**
+[#IndexStyles%3a#Level1] **б**адари  236, 369, 400
+[#IndexStyles%3a#Level1] баньян  224, 238
+[#IndexStyles%3a#Level1] бибхитака  357, **518**
+[#IndexStyles%3a#Level1] биджака  369, **520**
+[#IndexStyles%3a#Level1] биджапурака  356, **517**, **520**
+[#IndexStyles%3a#Level1] билва  239, 356, 357, 369
+[#IndexStyles%3a#Level1] бхавья  369, **520**
+[#IndexStyles%3a#Level1] бхаллатака  239, **493**
+[#IndexStyles%3a#Level1] бхурджа  370, **521**
+[#IndexStyles%3a#Level1] **д**арбха  23, 75, 384, 399, 403, **529**
+[#IndexStyles%3a#Level1] деодар  316
+[#IndexStyles%3a#Level1] джамбу  237, 358, 369, **492**, **518**, **547**
+[#IndexStyles%3a#Level1] джати  358, **518**
+[#IndexStyles%3a#Level1] джримбха  163, **481**
+[#IndexStyles%3a#Level1] дхава  369
+[#IndexStyles%3a#Level1] дханвана  369, **520**
+[#IndexStyles%3a#Level1] **и**нгуди  212, 344, 345, 399, 403, **489**, **515**, **528**
+[#IndexStyles%3a#Level1] индури  400
+[#IndexStyles%3a#Level1] **к**апиттха  356, **517**
+[#IndexStyles%3a#Level1] карникара  363, **519**
+[#IndexStyles%3a#Level1] каша  139, **477**
+[#IndexStyles%3a#Level1] кашмарья  369, **520**
+[#IndexStyles%3a#Level1] киншука  239, 262, **493**
+[#IndexStyles%3a#Level1] ковидра  335, **514**
+[#IndexStyles%3a#Level1] краунча  47, 178, 317, 323, 401
+[#IndexStyles%3a#Level1] куша  29, 71, 86, 121, 130, 139, 169, 193, 257, 344, 370, 382, 383, 427, 428, **482**, **551**
+[#IndexStyles%3a#Level1] куштха  370, **521**
+[#IndexStyles%3a#Level1] кхадира  257
+[#IndexStyles%3a#Level1] **л**одхра  369, **520**
+[#IndexStyles%3a#Level1] **м**адхука  369, **520**
+[#IndexStyles%3a#Level1] макара  80
+[#IndexStyles%3a#Level1] малати  358, **518**
+[#IndexStyles%3a#Level1] маллика  358, **518**
+[#IndexStyles%3a#Level1] **н**ипа  369, **520**
+[#IndexStyles%3a#Level1] **п**адмака  316, **509**
+[#IndexStyles%3a#Level1] панаса  356, 369, **517**
+[#IndexStyles%3a#Level1] прияка  293, **505**
+[#IndexStyles%3a#Level1] пуннага  370, **521**
+[#IndexStyles%3a#Level1] **р**атханга  **521**
+[#IndexStyles%3a#Level1] **с**аллаки  236, **492**
+[#IndexStyles%3a#Level1] сандал  17, 45, 71, 84, 86, 152, 275, 295, 316, 360, 361, 437, 438, **480**, **540**
+[#IndexStyles%3a#Level1] сарала  316, 357, **509**, **518**
+[#IndexStyles%3a#Level1] **т**ала  358, 383
+[#IndexStyles%3a#Level1] тамалака  358, **518**
+[#IndexStyles%3a#Level1] тилака  358, 369
+[#IndexStyles%3a#Level1] тиндука  369
+[#IndexStyles%3a#Level1] тиниша  369, **520**
+[#IndexStyles%3a#Level1] **у**думбара  71, **467**
+[#IndexStyles%3a#Level1] **ч**акравака  211, 401, **514**, **521**
+[#IndexStyles%3a#Level1] чампака  47, **464**
+[#IndexStyles%3a#Level1] чута  356, **517**
+[#IndexStyles%3a#Level1] **ш**ала или сала  293, 299, 374, 378, 381, 383
+[#IndexStyles%3a#Level1] шиншапа  358, **518**
