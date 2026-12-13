@@ -1,4 +1,4 @@
-_Created: 12-06-2026 · Last updated: 05-09-2026_
+_Created: 12-06-2026 · Last updated: 13-12-2026_
 
 # Манифест загрузки аудиокниги 1986 г. на Internet Archive
 
@@ -6,6 +6,15 @@ _Created: 12-06-2026 · Last updated: 05-09-2026_
 (книги V–VI — только локально, в git их нет и не было). Контрольные суммы ниже
 зафиксированы также в [data/audio.json](../data/audio.json); после загрузки IA
 пересчитает свои хэши — сверить с этими.
+
+> **Обновление 13-12-2026:** пять MP3, лежавших в git-дереве (книги I–IV, VII),
+> перенесены в GitHub Release [`audio-1986`](https://github.com/gasyoun/RussianRamayana/releases/tag/audio-1986)
+> с ASCII-именами `book-N-*.mp3`; `data/audio.json` и `index.html` ссылаются туда.
+> Item `ramayana-russian-1986` на Internet Archive на 13-12-2026 не существует
+> (HTTP 404 на `/details/` и пустые метаданные), загрузка по-прежнему ждёт
+> разрешения прав на текст Потаповой. После загрузки `ia_url` в `audio.json`
+> имеет приоритет над `url` (`resolveAudioUrl` в `js/utils.js`) — страницы
+> переключатся без правок.
 
 ## Метаданные item
 
