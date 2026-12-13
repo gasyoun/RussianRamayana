@@ -17,9 +17,10 @@ bin-release/
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
 
-# Oversized audiobook files: keep local, publish via external hosting/GitHub Releases/LFS.
-Рамаяна 1986. Книга 5. Прекрасная.MP3
-Рамаяна 1986. Книга 6. Битва.MP3
+# Audiobook MP3s live outside the git tree (GitHub Release `audio-1986`,
+# referenced from data/audio.json and index.html). Never commit them again.
+/*.mp3
+/*.MP3
 
 # Oversized Word source (109 MB, over GitHub's 100 MiB push limit): keep local,
 # only the converted .md (Leitan-Sundarakanda/_Перевод сундараканды.md) is tracked.

@@ -12,7 +12,7 @@ const safeUrl = u => {
 /**
  * Single switch for audiobook host migration (DH_ROADMAP Phase 0 / Phase 1).
  * Prefer ia_url when Phase 1 fills it (archive.org); else fall back to url
- * (today: raw.githubusercontent.com). Non-https / empty → ''.
+ * (today: GitHub Release assets `audio-1986`). Non-https / empty → ''.
  * Pages must call this instead of reading track.url directly.
  */
 function resolveAudioUrl(track) {

@@ -1,8 +1,21 @@
-_Created: 14-05-2026 · Last updated: 21-11-2026_
+_Created: 14-05-2026 · Last updated: 13-12-2026_
 
 # Changelog
 
 Рабочий журнал изменений, решений и уточнений по проекту `RussianRamayana`.
+
+## 2026-12-13
+
+- **Аудиокнига вынесена из git-дерева в GitHub Release
+  [`audio-1986`](https://github.com/gasyoun/RussianRamayana/releases/tag/audio-1986)**
+  (SubQ Savant 1.4 Free): пять MP3 (книги I–IV, VII; ~306 МБ) удалены из индекса,
+  ассеты загружены с ASCII-именами `book-N-*.mp3`, SHA-256 сверены с записями
+  `data/audio.json` (совпадают). `data/audio.json`, `index.html` и
+  `mockups/minimal.html` переключены на release-URL; `.gitignore` теперь держит
+  `/*.mp3` и `/*.MP3`; `docs/ia-upload.md` дополнен: IA-item
+  `ramayana-russian-1986` на 13-12-2026 не существует (404). Пак `.git`
+  (743 МБ) этим не сжимается — история чистится только отдельным
+  `git filter-repo` с force-push, это решение человека.
 
 ## 2026-11-23
 
