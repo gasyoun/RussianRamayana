@@ -157,14 +157,38 @@
 
 <script src="../js/utils.js"></script>
 <script>
-async function loadEpisode() {
-  try {
-    const res = await fetch('../data/comparison-episodes.json');
-    const data = await res.json();
-    const episodeId = window.location.hash ? decodeURIComponent(window.location.hash.slice(1)) : 'sundarakanda-start';
-    const episode = data.find(e => e.id === episodeId);
+let episodesRequest;
 
-    if(!episode) return;
+async function loadEpisode() {
+  const header = document.getElementById('episode-header');
+  const container = document.getElementById('comparison-content');
+  const commentaryBox = document.getElementById('commentary-box');
+  const commentaryText = document.getElementById('commentary-text');
+
+  try {
+    if (!episodesRequest) {
+      episodesRequest = loadJSON('../data/comparison-episodes.json', 'episode-header');
+    }
+    const data = await episodesRequest;
+    container.innerHTML = '';
+    commentaryBox.style.display = 'none';
+    commentaryText.textContent = '';
+    if (!data) {
+      episodesRequest = null; // Allow the next navigation to retry.
+      return;
+    }
+
+    // Use the current fragment, even if it changed while data was loading.
+    let episodeId = 'sundarakanda-start';
+    const hash = window.location.hash.slice(1);
+    if (hash) {
+      try { episodeId = decodeURIComponent(hash); } catch { episodeId = ''; }
+    }
+    const episode = data.find(e => e.id === episodeId);
+    if (!episode || !Array.isArray(episode.sections) || !episode.sections.length) {
+      header.innerHTML = '<h1>Эпизод не найден</h1>';
+      return;
+    }
 
     const refUrl = safeUrl(episode.canonical_url || '');
     const corpusUrl = safeUrl(episode.corpus_url || '');
@@ -175,14 +199,12 @@ async function loadEpisode() {
         ${refUrl ? `<a href="${refUrl}" target="_blank" rel="noopener noreferrer">санскрит (valmikiramayan.net)</a>` : ''}
         ${corpusUrl ? `<a href="${corpusUrl}" target="_blank" rel="noopener noreferrer">перевод Потаповой</a>` : ''}
       </p>` : '';
-    document.getElementById('episode-header').innerHTML = `
+    header.innerHTML = `
       <h1>${esc(episode.title)}</h1>
       <p class="intro">${esc(episode.description)}</p>
       ${refLine}
     `;
 
-    const container = document.getElementById('comparison-content');
-    container.innerHTML = '';
     episode.sections.forEach(sec => {
       const div = document.createElement('div');
       div.className = 'comparison-block';
@@ -194,17 +216,19 @@ async function loadEpisode() {
     });
 
     if(episode.commentary) {
-      document.getElementById('commentary-box').style.display = 'block';
-      document.getElementById('commentary-text').textContent = episode.commentary;
+      commentaryBox.style.display = 'block';
+      commentaryText.textContent = episode.commentary;
     }
 
   } catch (e) {
     console.error('Error loading episode:', e);
-    document.getElementById('episode-header').innerHTML = '<p style="color:var(--ink-muted);font-style:italic;text-align:center;padding:24px;">Не удалось загрузить данные. Попробуйте обновить страницу.</p>';
+    episodesRequest = null;
+    header.innerHTML = '<p style="color:var(--ink-muted);font-style:italic;text-align:center;padding:24px;">Не удалось загрузить данные. Попробуйте обновить страницу.</p>';
   }
 }
 
 window.addEventListener('DOMContentLoaded', loadEpisode);
+window.addEventListener('hashchange', loadEpisode);
 </script>
 
 </body>
