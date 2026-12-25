@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "generated_utc": "2026-12-25T13:32Z",
+  "verdict": "tests",
+  "tests": {
+    "tests/test_comparison_navigation.py": "unreviewed",
+    "tests/test_drafts_gate.py": "unreviewed",
+    "tests/test_import_donations.py": "unreviewed",
+    "tools/test_manifest_gate.py": "unreviewed"
+  }
+}
